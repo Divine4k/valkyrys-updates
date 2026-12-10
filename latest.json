@@ -1,10 +1,10 @@
 {
-  "version": "1.5.5",
+  "version": "1.5.6",
   "date": "2026-12-10",
-  "url": "https://raw.githubusercontent.com/Divine4k/valkyrys-updates/main/packages/valkyrys-app-1.5.5.zip",
-  "sha256": "bd8ed2f56c1e31866a5124c762e162f3452c8fc6c38c8306f304dbbbbc76a576",
-  "size": 2354189,
+  "url": "https://raw.githubusercontent.com/Divine4k/valkyrys-updates/main/packages/valkyrys-app-1.5.6.zip",
+  "sha256": "12ae8a93c34b34190ecc3782080fc9bf32b43d9411c300ac76a58137604df427",
+  "size": 2354535,
   "minLoader": 1,
   "notes": [],
-  "signature": "wl4k9DDeLIJT6rNm3329HuJgmaa/94NEVwkTbpw4ZE1cUyXkvRBMf0t91K8s7GonLOcS3Kyuasdt+zKRlH6pDA=="
+  "signature": "O+Zhu0cMOciwnFVk69pOc2wEyTdLbPhLXofh1C+NDuhCXW0/2j5v/lgbSr/3BfpO8zOvhyqDGgjC0gzFBdxcBg=="
 }
